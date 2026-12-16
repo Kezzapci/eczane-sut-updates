@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.10.02",
-  "published": "02/10/2026",
-  "sourceUrl": "https://www.sgk.gov.tr/duyuru/detay/02102026-SUT-Degisiklik-Tebligi-Islenmis-Guncel-2013-SUT-2026-10-02-02-50-06",
-  "sourceFile": "2026.10.02-Değişiklik Tebliği İşlenmiş Güncel 2013 SUT.zip",
-  "sha256": "23286a97639a4b968eefebafbc6ccaf47a510e94915c6c101db3ebbb668fe7f5",
-  "bytes": 33416660,
-  "packageUrl": "https://github.com/Kezzapci/eczane-sut-updates/releases/download/sut-data-2026.10.02-23286a97/sut-2026.10.02.zip",
+  "dataVersion": "2026.12.12",
+  "published": "12/12/2026",
+  "sourceUrl": "https://www.sgk.gov.tr/duyuru/detay/12122026-SUT-Degisiklik-Tebligi-Islenmis-Guncel-2013-SUT-2026-12-15-09-25-03",
+  "sourceFile": "2026.12.12-Değişiklik Tebliği İşlenmiş Güncel 2013 SUT.zip",
+  "sha256": "dbdbb5db89f15def236b4bd5250410611739b6b8923a5e9f2399d6fbb1f6b129",
+  "bytes": 34958441,
+  "packageUrl": "https://github.com/Kezzapci/eczane-sut-updates/releases/download/sut-data-2026.12.12-dbdbb5db/sut-2026.12.12.zip",
   "delivery": "github-release",
-  "generatedAt": "2026-11-04T11:37:12.543Z"
+  "generatedAt": "2026-12-16T14:55:24.106Z"
 }
