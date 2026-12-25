@@ -4,9 +4,9 @@
   "published": "12/12/2026",
   "sourceUrl": "https://www.sgk.gov.tr/duyuru/detay/12122026-SUT-Degisiklik-Tebligi-Islenmis-Guncel-2013-SUT-2026-12-15-09-25-03",
   "sourceFile": "2026.12.12-Değişiklik Tebliği İşlenmiş Güncel 2013 SUT.zip",
-  "sha256": "65969e7821c56482482a51aa20ae69dfa98f87840af1bfade772f5c08844be18",
-  "bytes": 34958441,
-  "packageUrl": "https://github.com/Kezzapci/eczane-sut-updates/releases/download/sut-data-2026.12.12-65969e78/sut-2026.12.12.zip",
+  "sha256": "ee8931f691bc2dc829b6b3d889067edfa5ed9a2d0fbfe32f4b5666a945fdf120",
+  "bytes": 34958442,
+  "packageUrl": "https://github.com/Kezzapci/eczane-sut-updates/releases/download/sut-data-2026.12.12-ee8931f6/sut-2026.12.12.zip",
   "delivery": "github-release",
-  "generatedAt": "2026-12-24T10:58:03.849Z"
+  "generatedAt": "2026-12-25T11:08:44.772Z"
 }
